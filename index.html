@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrono Elite | Premium Watches</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <h1 class="logo">Chrono <span>Elite</span></h1>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#about">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="animate-up">Timeless Elegance on Your Wrist</h2>
+            <p class="animate-up delay-1">Discover our exclusive collection of premium watches designed for the modern
+                connoisseur.</p>
+            <a href="#collections" class="btn-primary animate-up delay-2">Shop Now</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Categories / Filters -->
+    <section class="filter-section container">
+        <div class="category-filters" id="categoryFilters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="luxury">Luxury</button>
+            <button class="filter-btn" data-filter="sports">Sports</button>
+            <button class="filter-btn" data-filter="smart">Smartwatches</button>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section id="collections" class="container">
+        <h2 class="section-title">Our Collection</h2>
+        <div class="product-grid" id="productGrid">
+            <!-- Products will be injected here by JS -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Chrono Elite</h3>
+                <p>The ultimate destination for premium and luxury timepieces.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Chrono Elite. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h2>Place Order</h2>
+            <div id="selectedProductDetails" class="order-product-preview"></div>
+            <form id="orderForm">
+                <input type="hidden" id="orderProductId">
+                <div class="form-group">
+                    <label for="customerName">Full Name</label>
+                    <input type="text" id="customerName" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="customerPhone">Phone Number</label>
+                    <input type="tel" id="customerPhone" required placeholder="+1 234 567 8900">
+                </div>
+                <div class="form-group">
+                    <label for="customerAddress">Shipping Address</label>
+                    <textarea id="customerAddress" required placeholder="123 Main St, City, Country"
+                        rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn-primary w-100">Confirm Order</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating Action Buttons -->
+    <a href="#" class="fab whatsapp-fab" id="whatsappBtn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Chatbot Window -->
+    <div class="chatbot-container active" id="chatbotContainer">
+        <div class="chatbot-header" id="chatbotHeader">
+            <div class="chatbot-title">
+                <i class="fas fa-robot"></i> Your Assistent
+            </div>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <!-- Messages injected by JS -->
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatInput" placeholder="Type a message...">
+            <button id="sendChatBtn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="store.js"></script>
+</body>
+
+</html>
